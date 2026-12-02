@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.choc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SplashOverlayMixin", "TitleScreenMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
